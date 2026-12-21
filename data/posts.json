@@ -1,5 +1,27 @@
 [
   {
+    "slug": "senbeku-58029",
+    "name": "SenBeku",
+    "zone": "พระนคร",
+    "title": "senbeku คาเฟ่ขนมอบย่านพระนคร บรรยากาศสบายเมนูหลากหลาย",
+    "excerpt": "คาเฟ่ SenBeku ที่พระนคร เสนอขนมอบสดใหม่และบรรยากาศสบาย ๆ ที่ทำให้คุณอยากหยุดพักและลิ้มลองทุกเมนู",
+    "date": "2026-12-21",
+    "photo": "assets/img/posts/senbeku-58029-1.webp",
+    "photos": [
+      "assets/img/posts/senbeku-58029-1.webp",
+      "assets/img/posts/senbeku-58029-2.webp",
+      "assets/img/posts/senbeku-58029-3.webp",
+      "assets/img/posts/senbeku-58029-4.webp",
+      "assets/img/posts/senbeku-58029-5.webp"
+    ],
+    "tags": [
+      "#คาเฟ่พระนคร",
+      "#pastry",
+      "#บรรยากาศสบาย",
+      "#ขนมอบ"
+    ]
+  },
+  {
     "slug": "hiddenwoods-cafe-58292",
     "name": "Hiddenwoods Cafe",
     "zone": "บางน้ำผึ้ง",
