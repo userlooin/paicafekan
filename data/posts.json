@@ -1,5 +1,28 @@
 [
   {
+    "slug": "real-coffee-32518",
+    "name": "Real Coffee",
+    "zone": "พญาไท",
+    "title": "Real Coffee คาเฟ่ย่านพญาไท บรรยากาศสบายที่กาแฟหอมกรุ่น",
+    "excerpt": "คาเฟ่พญาไท Real Coffee มีบรรยากาศสบายและกาแฟหอมกรุ่นที่คุณต้องลอง สัมผัสความผ่อนคลายในย่านใจกลางเมือง",
+    "date": "2026-12-22",
+    "photo": "assets/img/posts/real-coffee-32518-1.webp",
+    "photos": [
+      "assets/img/posts/real-coffee-32518-1.webp",
+      "assets/img/posts/real-coffee-32518-2.webp",
+      "assets/img/posts/real-coffee-32518-3.webp",
+      "assets/img/posts/real-coffee-32518-4.webp",
+      "assets/img/posts/real-coffee-32518-5.webp"
+    ],
+    "tags": [
+      "#พญาไท",
+      "#คาเฟ่พญาไท",
+      "#RealCoffee",
+      "#บรรยากาศดี",
+      "#กาแฟหอม"
+    ]
+  },
+  {
     "slug": "plant-workshop-cafe-3nob3",
     "name": "Plant workshop cafe",
     "zone": "พญาไท",
