@@ -1,5 +1,27 @@
 [
   {
+    "slug": "plant-workshop-cafe-3nob3",
+    "name": "Plant workshop cafe",
+    "zone": "พญาไท",
+    "title": "Plant workshop cafe คาเฟ่บรรยากาศเขียวขจีย่านพญาไท เมนูศิลป์พืช",
+    "excerpt": "คาเฟ่พญาไท Plant workshop cafe ผสมผสานธรรมชาติและศิลปะในเมนูพืช สร้างบรรยากาศผ่อนคลายที่คุณอยากลองเยือน",
+    "date": "2026-12-22",
+    "photo": "assets/img/posts/plant-workshop-cafe-3nob3-1.webp",
+    "photos": [
+      "assets/img/posts/plant-workshop-cafe-3nob3-1.webp",
+      "assets/img/posts/plant-workshop-cafe-3nob3-2.webp",
+      "assets/img/posts/plant-workshop-cafe-3nob3-3.webp",
+      "assets/img/posts/plant-workshop-cafe-3nob3-4.webp",
+      "assets/img/posts/plant-workshop-cafe-3nob3-5.webp"
+    ],
+    "tags": [
+      "#พญาไท",
+      "#คาเฟ่บรรยากาศดี",
+      "#คาเฟ่ธรรมชาติ",
+      "#PlantWorkshopCafe"
+    ]
+  },
+  {
     "slug": "senbeku-58029",
     "name": "SenBeku",
     "zone": "พระนคร",
