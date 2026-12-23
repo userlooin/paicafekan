@@ -1,5 +1,28 @@
 [
   {
+    "slug": "cafe-kaldi-76322",
+    "name": "Cafe Kaldi",
+    "zone": "รัชดา",
+    "title": "Cafe Kaldi คาเฟ่บรรยากาศสบายย่านรัชดา ที่กาแฟหอมกรุ่นและทำเลใจกลาง",
+    "excerpt": "Cafe Kaldi ที่รัชดาให้บรรยากาศสบายพร้อมกาแฟหอมกรุ่น เหมาะกับการพักผ่อนหรือทำงาน อ่านต่อเพื่อรู้เหตุผลที่คุณต้องไป!",
+    "date": "2026-12-23",
+    "photo": "assets/img/posts/cafe-kaldi-76322-1.webp",
+    "photos": [
+      "assets/img/posts/cafe-kaldi-76322-1.webp",
+      "assets/img/posts/cafe-kaldi-76322-2.webp",
+      "assets/img/posts/cafe-kaldi-76322-3.webp",
+      "assets/img/posts/cafe-kaldi-76322-4.webp",
+      "assets/img/posts/cafe-kaldi-76322-5.webp"
+    ],
+    "tags": [
+      "#คาเฟ่รัชดา",
+      "#CafeKaldi",
+      "#บรรยากาศสบาย",
+      "#กาแฟหอม",
+      "#กรุงเทพคาเฟ่"
+    ]
+  },
+  {
     "slug": "coffee-no-9-5vljk",
     "name": "Coffee no.9",
     "zone": "อารีย์",
