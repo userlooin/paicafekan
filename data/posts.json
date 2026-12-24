@@ -1,5 +1,28 @@
 [
   {
+    "slug": "fada-coffee-tea-wugji",
+    "name": "fada coffee & tea",
+    "zone": "พญาไท",
+    "title": "fada coffee & tea คาเฟ่บรรยากาศสบายย่านพญาไท เมนูชาเขียวหอมและมุมมองเมือง",
+    "excerpt": "คาเฟ่พญาไท fada coffee & tea ให้บรรยากาศสบายและชาเขียวหอมละมุน เห็นแล้วอยากเข้าไปชิมและนั่งอ่านหนังสือเลย",
+    "date": "2026-12-24",
+    "photo": "assets/img/posts/fada-coffee-tea-wugji-1.webp",
+    "photos": [
+      "assets/img/posts/fada-coffee-tea-wugji-1.webp",
+      "assets/img/posts/fada-coffee-tea-wugji-2.webp",
+      "assets/img/posts/fada-coffee-tea-wugji-3.webp",
+      "assets/img/posts/fada-coffee-tea-wugji-4.webp",
+      "assets/img/posts/fada-coffee-tea-wugji-5.webp"
+    ],
+    "tags": [
+      "#พญาไท",
+      "#คาเฟ่บรรยากาศดี",
+      "#ชาเขียว",
+      "#fadaCoffee",
+      "#BangkokCafe"
+    ]
+  },
+  {
     "slug": "coffee-berry-lcnj5",
     "name": "Coffee Berry",
     "zone": "อโศก",
