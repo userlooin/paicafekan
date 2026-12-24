@@ -1,5 +1,28 @@
 [
   {
+    "slug": "coffee-berry-lcnj5",
+    "name": "Coffee Berry",
+    "zone": "อโศก",
+    "title": "Coffee Berry คาเฟ่เมนูเบอร์รี่สดย่านอโศก ที่บรรยากาศร่มรื่น",
+    "excerpt": "คาเฟ่อโศก Coffee Berry มีบรรยากาศร่มรื่นและเมนูเบอร์รี่อร่อย เหมาะสำหรับคนที่ต้องการพักผ่อนในใจกลางอโศก",
+    "date": "2026-12-24",
+    "photo": "assets/img/posts/coffee-berry-lcnj5-1.webp",
+    "photos": [
+      "assets/img/posts/coffee-berry-lcnj5-1.webp",
+      "assets/img/posts/coffee-berry-lcnj5-2.webp",
+      "assets/img/posts/coffee-berry-lcnj5-3.webp",
+      "assets/img/posts/coffee-berry-lcnj5-4.webp",
+      "assets/img/posts/coffee-berry-lcnj5-5.webp"
+    ],
+    "tags": [
+      "#คาเฟ่อโศก",
+      "#CoffeeBerry",
+      "#คาเฟ่บรรยากาศดี",
+      "#เบอร์รีิสด",
+      "#อโศก"
+    ]
+  },
+  {
     "slug": "cafe-kaldi-76322",
     "name": "Cafe Kaldi",
     "zone": "รัชดา",
