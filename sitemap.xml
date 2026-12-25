@@ -18,10 +18,19 @@
   <url><loc>https://paicafekan.com/cafe/sathorn/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://paicafekan.com/cafe/silom/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://paicafekan.com/cafe/ari/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://paicafekan.com/cafe/asoke/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://paicafekan.com/cafe/asoke/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://paicafekan.com/cafe/charoen-krung/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://paicafekan.com/cafe/yaowarat/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://paicafekan.com/cafe/ekamai/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://paicafekan.com/posts/dean-deluca-hvjyq/</loc>
+    <lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/dean-deluca-hvjyq-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/dean-deluca-hvjyq-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/dean-deluca-hvjyq-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/dean-deluca-hvjyq-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/dean-deluca-hvjyq-5.webp</image:loc></image:image>
+  </url>
   <url>
     <loc>https://paicafekan.com/posts/future-cafe-restaurant-mugji/</loc>
     <lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
@@ -551,9 +560,5 @@
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/factory-coffee-47185-3.webp</image:loc></image:image>
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/factory-coffee-47185-4.webp</image:loc></image:image>
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/factory-coffee-47185-5.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://paicafekan.com/posts/sarnies-64717/</loc>
-    <lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
   </url>
 </urlset>

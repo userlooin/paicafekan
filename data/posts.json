@@ -1,5 +1,28 @@
 [
   {
+    "slug": "dean-deluca-hvjyq",
+    "name": "Dean & DeLuca",
+    "zone": "อโศก",
+    "title": "Dean & DeLuca คาเฟ่อโศกเมนูพรีเมียมบรรยากาศหรู พร้อมของว่างอร่อย",
+    "excerpt": "หากคุณมองหาคาเฟ่อโศกที่ผสมผสานเมนูพรีเมียมกับบรรยากาศหรู Dean & DeLuca จะทำให้คุณอยากหยุดพักและลิ้มลองของว่างอร่อย",
+    "date": "2026-12-25",
+    "photo": "assets/img/posts/dean-deluca-hvjyq-1.webp",
+    "photos": [
+      "assets/img/posts/dean-deluca-hvjyq-1.webp",
+      "assets/img/posts/dean-deluca-hvjyq-2.webp",
+      "assets/img/posts/dean-deluca-hvjyq-3.webp",
+      "assets/img/posts/dean-deluca-hvjyq-4.webp",
+      "assets/img/posts/dean-deluca-hvjyq-5.webp"
+    ],
+    "tags": [
+      "#คาเฟ่อโศก",
+      "#DeanDeLuca",
+      "#คาเฟ่หรู",
+      "#ของว่างพรีเมียม",
+      "#BangkokCafe"
+    ]
+  },
+  {
     "slug": "future-cafe-restaurant-mugji",
     "name": "Future Cafe & Restaurant",
     "zone": "รัชดา",
@@ -1345,22 +1368,6 @@
       "#บรรยากาศอุตสาหกรรม",
       "#กาแฟคุณภาพ",
       "#กรุงเทพ"
-    ]
-  },
-  {
-    "slug": "sarnies-64717",
-    "name": "Sarnies",
-    "zone": "บางรัก",
-    "title": "Sarnies ตึกเก่าร้อยปีซอยเจริญกรุง 44 บรันช์แน่น กาแฟคั่วเข้มสไตล์สิงคโปร์",
-    "excerpt": "สัมผัสเสน่ห์คาเฟ่ในตึกเก่าย่านเจริญกรุงที่ Sarnies กาแฟคั่วสดคุณภาพเยี่ยม บรันช์รสชาติเข้มข้น และบรรยากาศสุดคลาสสิกที่สายคาเฟ่ไม่ควรพลาด",
-    "date": "2026-11-02",
-    "photo": "",
-    "tags": [
-      "#คาเฟ่บางรัก",
-      "#คาเฟ่เจริญกรุง",
-      "#คาเฟ่บรรยากาศดีกรุงเทพ",
-      "#รีวิวคาเฟ่",
-      "#SarniesBangkok"
     ]
   }
 ]
