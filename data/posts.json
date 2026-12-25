@@ -1,5 +1,28 @@
 [
   {
+    "slug": "future-cafe-restaurant-mugji",
+    "name": "Future Cafe & Restaurant",
+    "zone": "รัชดา",
+    "title": "Future Cafe & Restaurant รัชดา คาเฟ่บรรยากาศดีเมนูหลากหลาย",
+    "excerpt": "คาเฟ่รัชดาที่มาพร้อมบรรยากาศสบายและเมนูหลากหลาย ทำให้คุณอยากหยุดพักและลิ้มลองที่ Future Cafe & Restaurant วันนี้!",
+    "date": "2026-12-25",
+    "photo": "assets/img/posts/future-cafe-restaurant-mugji-1.webp",
+    "photos": [
+      "assets/img/posts/future-cafe-restaurant-mugji-1.webp",
+      "assets/img/posts/future-cafe-restaurant-mugji-2.webp",
+      "assets/img/posts/future-cafe-restaurant-mugji-3.webp",
+      "assets/img/posts/future-cafe-restaurant-mugji-4.webp",
+      "assets/img/posts/future-cafe-restaurant-mugji-5.webp"
+    ],
+    "tags": [
+      "#รัชดา",
+      "#คาเฟ่รัชดา",
+      "#บรรยากาศดีกรุงเทพ",
+      "#เมนูหลากหลาย",
+      "#FutureCafe"
+    ]
+  },
+  {
     "slug": "so-k-cafe-dywzl",
     "name": "So-K Cafe",
     "zone": "เยาวราช",
@@ -1338,22 +1361,6 @@
       "#คาเฟ่บรรยากาศดีกรุงเทพ",
       "#รีวิวคาเฟ่",
       "#SarniesBangkok"
-    ]
-  },
-  {
-    "slug": "blue-whale-392-60390",
-    "name": "Blue Whale 392",
-    "zone": "พระนคร",
-    "title": "Blue Whale 392 คาเฟ่ท่าเตียน แต่งร้านเป็นท้องทะเลสีน้ำเงิน ถ่ายรูปสวยทุกมุม",
-    "excerpt": "สัมผัสบรรยากาศใต้ทะเลสีครามที่ Blue Whale 392 คาเฟ่ท่าเตียนสุดเก๋ในย่านพระนคร โดดเด่นด้วยดีไซน์เฉดน้ำเงินและเครื่องดื่มรสชาติดีที่สายคาเฟ่ไม่ควรพลาด",
-    "date": "2026-11-02",
-    "photo": "",
-    "tags": [
-      "#คาเฟ่พระนคร",
-      "#BlueWhale392",
-      "#คาเฟ่ท่าเตียน",
-      "#คาเฟ่บรรยากาศดีกรุงเทพ",
-      "#รีวิวคาเฟ่"
     ]
   }
 ]
