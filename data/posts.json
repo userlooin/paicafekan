@@ -1,5 +1,28 @@
 [
   {
+    "slug": "monty-s-61253",
+    "name": "Monty’s",
+    "zone": "ทองหล่อ",
+    "title": "Monty’s คาเฟ่ทองหล่อบรรยากาศโมเดิร์น ที่เมนูของหวานอร่อย",
+    "excerpt": "บรรยากาศโมเดิร์นของ Monty’s ใจกลางทองหล่อพร้อมของหวานทำเองที่ต้องลอง อยากรู้เมนูเด็ดและทำเลดีอ่านต่อ!",
+    "date": "2026-12-26",
+    "photo": "assets/img/posts/monty-s-61253-1.webp",
+    "photos": [
+      "assets/img/posts/monty-s-61253-1.webp",
+      "assets/img/posts/monty-s-61253-2.webp",
+      "assets/img/posts/monty-s-61253-3.webp",
+      "assets/img/posts/monty-s-61253-4.webp",
+      "assets/img/posts/monty-s-61253-5.webp"
+    ],
+    "tags": [
+      "#คาเฟ่ทองหล่อ",
+      "#Montys",
+      "#บรรยากาศโมเดิร์น",
+      "#ของหวานทำเอง",
+      "#คาเฟ่กรุงเทพ"
+    ]
+  },
+  {
     "slug": "dean-deluca-hvjyq",
     "name": "Dean & DeLuca",
     "zone": "อโศก",
@@ -1345,29 +1368,6 @@
       "#กรุงเทพคาเฟ่",
       "#คอฟฟี่โรสตี้",
       "#คาเฟ่บรรยากาศดีกรุงเทพ"
-    ]
-  },
-  {
-    "slug": "factory-coffee-47185",
-    "name": "Factory Coffee",
-    "zone": "พญาไท",
-    "title": "Factory Coffee พญาไท ลอฟต์สไตล์อุตสาหกรรม กาแฟดี นั่งทำงานได้ยาว ๆ",
-    "excerpt": "Factory Coffee คาเฟ่พญาไทบรรยากาศอุตสาหกรรมพร้อมกาแฟคุณภาพและเมนูหลากหลาย เหมาะสำหรับทำงานหรือพักผ่อนในกรุงเทพฯ",
-    "date": "2026-11-04",
-    "photo": "assets/img/posts/factory-coffee-47185-1.webp",
-    "photos": [
-      "assets/img/posts/factory-coffee-47185-1.webp",
-      "assets/img/posts/factory-coffee-47185-2.webp",
-      "assets/img/posts/factory-coffee-47185-3.webp",
-      "assets/img/posts/factory-coffee-47185-4.webp",
-      "assets/img/posts/factory-coffee-47185-5.webp"
-    ],
-    "tags": [
-      "#คาเฟ่พญาไท",
-      "#FactoryCoffee",
-      "#บรรยากาศอุตสาหกรรม",
-      "#กาแฟคุณภาพ",
-      "#กรุงเทพ"
     ]
   }
 ]
