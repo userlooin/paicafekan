@@ -1,5 +1,28 @@
 [
   {
+    "slug": "bantatthong-caf-mcgq2",
+    "name": "Bantatthong Café",
+    "zone": "สยาม",
+    "title": "Bantatthong Café สยาม คาเฟ่บรรยากาศสบายที่เมนูขนมทำเองอร่อย",
+    "excerpt": "คาเฟ่สยาม Bantatthong Café มีบรรยากาศสบายและเมนูของหวานทำเองอร่อย ทำให้คุณอยากหยุดพักที่นี่ทันที",
+    "date": "2026-12-26",
+    "photo": "assets/img/posts/bantatthong-caf-mcgq2-1.webp",
+    "photos": [
+      "assets/img/posts/bantatthong-caf-mcgq2-1.webp",
+      "assets/img/posts/bantatthong-caf-mcgq2-2.webp",
+      "assets/img/posts/bantatthong-caf-mcgq2-3.webp",
+      "assets/img/posts/bantatthong-caf-mcgq2-4.webp",
+      "assets/img/posts/bantatthong-caf-mcgq2-5.webp"
+    ],
+    "tags": [
+      "#สยาม",
+      "#คาเฟ่สยาม",
+      "#ขนมทำเอง",
+      "#บรรยากาศสบาย",
+      "#BangkokCafe"
+    ]
+  },
+  {
     "slug": "monty-s-61253",
     "name": "Monty’s",
     "zone": "ทองหล่อ",
@@ -1345,29 +1368,6 @@
       "#กาแฟศิลปะ",
       "#GalleryDrip",
       "#BangkokCafe"
-    ]
-  },
-  {
-    "slug": "paga-microroastery-49617",
-    "name": "PAGA Microroastery",
-    "zone": "อโศก",
-    "title": "PAGA Microroastery อโศก คั่วกาแฟเองจากฟาร์ม สดใหม่ทุกแก้ว เปิด 08:00",
-    "excerpt": "PAGA Microroastery ที่อโศก เสนอกาแฟคั่วสดบรรยากาศสบาย เหมาะกับการทำงานหรือพักผ่อนสั้น ๆ",
-    "date": "2026-11-05",
-    "photo": "assets/img/posts/paga-microroastery-49617-1.webp",
-    "photos": [
-      "assets/img/posts/paga-microroastery-49617-1.webp",
-      "assets/img/posts/paga-microroastery-49617-2.webp",
-      "assets/img/posts/paga-microroastery-49617-3.webp",
-      "assets/img/posts/paga-microroastery-49617-4.webp",
-      "assets/img/posts/paga-microroastery-49617-5.webp"
-    ],
-    "tags": [
-      "#คาเฟ่อโศก",
-      "#PAGAMicroroastery",
-      "#กรุงเทพคาเฟ่",
-      "#คอฟฟี่โรสตี้",
-      "#คาเฟ่บรรยากาศดีกรุงเทพ"
     ]
   }
 ]
