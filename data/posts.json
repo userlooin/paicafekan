@@ -1,5 +1,28 @@
 [
   {
+    "slug": "lunas-lunas-voqvm",
+    "name": "LUNAS LUNAS",
+    "zone": "พระโขนง",
+    "title": "LUNAS LUNAS คาเฟ่บรรยากาศร่มรื่นย่านพระโขนง เมนูขนมทำเองอร่อย",
+    "excerpt": "LUNAS LUNAS ที่พระโขนงมอบบรรยากาศสบายกับขนมทำเองอร่อย เหนื่อยวันทำงานอยากพักผ่อนมาที่นี่เลย!",
+    "date": "2026-12-27",
+    "photo": "assets/img/posts/lunas-lunas-voqvm-1.webp",
+    "photos": [
+      "assets/img/posts/lunas-lunas-voqvm-1.webp",
+      "assets/img/posts/lunas-lunas-voqvm-2.webp",
+      "assets/img/posts/lunas-lunas-voqvm-3.webp",
+      "assets/img/posts/lunas-lunas-voqvm-4.webp",
+      "assets/img/posts/lunas-lunas-voqvm-5.webp"
+    ],
+    "tags": [
+      "#พระโขนง",
+      "#คาเฟ่บรรยากาศดี",
+      "#ขนมทำเอง",
+      "#LUNASLUNAS",
+      "#Sukhumvit71"
+    ]
+  },
+  {
     "slug": "bantatthong-caf-mcgq2",
     "name": "Bantatthong Café",
     "zone": "สยาม",
@@ -1345,29 +1368,6 @@
       "#คาเฟ่",
       "#กาแฟ",
       "#บรรยากาศดี"
-    ]
-  },
-  {
-    "slug": "gallery-drip-coffee-12395",
-    "name": "Gallery Drip Coffee",
-    "zone": "สยาม",
-    "title": "Gallery Drip Coffee ในหอศิลป์ฯ สยาม ดริปกาแฟช้า ๆ ในบรรยากาศแกลเลอรี",
-    "excerpt": "คาเฟ่ Gallery Drip Coffee ที่สยาม กรุงเทพฯ บอกทุกอย่างจากบรรยากาศศิลปะจนถึงเมนูกาแฟคุณภาพและการเดินทางสะดวก.",
-    "date": "2026-11-05",
-    "photo": "assets/img/posts/gallery-drip-coffee-12395-1.webp",
-    "photos": [
-      "assets/img/posts/gallery-drip-coffee-12395-1.webp",
-      "assets/img/posts/gallery-drip-coffee-12395-2.webp",
-      "assets/img/posts/gallery-drip-coffee-12395-3.webp",
-      "assets/img/posts/gallery-drip-coffee-12395-4.webp",
-      "assets/img/posts/gallery-drip-coffee-12395-5.webp"
-    ],
-    "tags": [
-      "#สยาม",
-      "#คาเฟ่",
-      "#กาแฟศิลปะ",
-      "#GalleryDrip",
-      "#BangkokCafe"
     ]
   }
 ]
