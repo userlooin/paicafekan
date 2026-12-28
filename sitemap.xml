@@ -23,6 +23,15 @@
   <url><loc>https://paicafekan.com/cafe/yaowarat/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://paicafekan.com/cafe/ekamai/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url>
+    <loc>https://paicafekan.com/posts/foxhole-bkk-cafe-juice-0sgq2/</loc>
+    <lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/foxhole-bkk-cafe-juice-0sgq2-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/foxhole-bkk-cafe-juice-0sgq2-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/foxhole-bkk-cafe-juice-0sgq2-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/foxhole-bkk-cafe-juice-0sgq2-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://paicafekan.com/assets/img/posts/foxhole-bkk-cafe-juice-0sgq2-5.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://paicafekan.com/posts/buttercoffs-cafe-nmuie/</loc>
     <lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/buttercoffs-cafe-nmuie-1.webp</image:loc></image:image>
@@ -551,14 +560,5 @@
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/yellow-lane-20417-3.webp</image:loc></image:image>
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/yellow-lane-20417-4.webp</image:loc></image:image>
     <image:image><image:loc>https://paicafekan.com/assets/img/posts/yellow-lane-20417-5.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://paicafekan.com/posts/phil-coffee-70590/</loc>
-    <lastmod>2026-11-06</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
-    <image:image><image:loc>https://paicafekan.com/assets/img/posts/phil-coffee-70590-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://paicafekan.com/assets/img/posts/phil-coffee-70590-2.webp</image:loc></image:image>
-    <image:image><image:loc>https://paicafekan.com/assets/img/posts/phil-coffee-70590-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://paicafekan.com/assets/img/posts/phil-coffee-70590-4.webp</image:loc></image:image>
-    <image:image><image:loc>https://paicafekan.com/assets/img/posts/phil-coffee-70590-5.webp</image:loc></image:image>
   </url>
 </urlset>
