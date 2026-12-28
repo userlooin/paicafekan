@@ -1,5 +1,28 @@
 [
   {
+    "slug": "buttercoffs-cafe-nmuie",
+    "name": "Buttercoffs. Cafe",
+    "zone": "พระนคร",
+    "title": "Buttercoffs. Cafe คาเฟ่สบายย่านพระนคร กาแฟหอมกรุ่น",
+    "excerpt": "คาเฟ่ Buttercoffs. Cafe บนถนนตะนาวให้บรรยากาศสบายและกาแฟหอมกรุ่น เหมาะสำหรับคนที่มองหาที่นั่งเงียบๆ ใจกลางพระนคร",
+    "date": "2026-12-28",
+    "photo": "assets/img/posts/buttercoffs-cafe-nmuie-1.webp",
+    "photos": [
+      "assets/img/posts/buttercoffs-cafe-nmuie-1.webp",
+      "assets/img/posts/buttercoffs-cafe-nmuie-2.webp",
+      "assets/img/posts/buttercoffs-cafe-nmuie-3.webp",
+      "assets/img/posts/buttercoffs-cafe-nmuie-4.webp",
+      "assets/img/posts/buttercoffs-cafe-nmuie-5.webp"
+    ],
+    "tags": [
+      "#คาเฟ่พระนคร",
+      "#กาแฟหอมกรุ่น",
+      "#บรรยากาศสบาย",
+      "#ButtercoffsCafe",
+      "#ถนนตะนาว"
+    ]
+  },
+  {
     "slug": "lunas-lunas-voqvm",
     "name": "LUNAS LUNAS",
     "zone": "พระโขนง",
@@ -1345,29 +1368,6 @@
       "#SpecialtyCoffeeกรุงเทพ",
       "#รีวิวคาเฟ่",
       "#คาเฟ่บรรยากาศดีกรุงเทพ"
-    ]
-  },
-  {
-    "slug": "roast-12349",
-    "name": "Roast",
-    "zone": "ทองหล่อ",
-    "title": "Roast ทองหล่อ ซอย 17 คาเฟ่สไตล์อินเตอร์ เมนูกาแฟครบครัน นั่งชิลทั้งวัน",
-    "excerpt": "Roast คาเฟ่ทองหล่อบรรยากาศดี เสนอเมนูกาแฟคุณภาพและของว่างหลากหลาย เหมาะกับการพักผ่อนหรือทำงาน.",
-    "date": "2026-11-05",
-    "photo": "assets/img/posts/roast-12349-1.webp",
-    "photos": [
-      "assets/img/posts/roast-12349-1.webp",
-      "assets/img/posts/roast-12349-2.webp",
-      "assets/img/posts/roast-12349-3.webp",
-      "assets/img/posts/roast-12349-4.webp",
-      "assets/img/posts/roast-12349-5.webp"
-    ],
-    "tags": [
-      "#Roast",
-      "#ทองหล่อ",
-      "#คาเฟ่",
-      "#กาแฟ",
-      "#บรรยากาศดี"
     ]
   }
 ]
